@@ -1,0 +1,1502 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bhavesh Desai - QA Engineer with 5+ years of experience in software testing, web applications, e-commerce and quality assurance.">
+    <meta name="author" content="Bhavesh Desai">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Bhavesh Desai | QA Engineer">
+    <meta property="og:description" content="Professional QA Engineering Portfolio">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bhaveshd36.github.io/">
+    <link rel="canonical" href="https://bhaveshd36.github.io/">
+    <title>Bhavesh Desai | QA Engineer</title>
+
+    <style>
+        :root {
+            --bg: #0b1120;
+            --surface: #111b2e;
+            --surface-hover: #17243b;
+            --text: #f1f5f9;
+            --muted: #a6b4c8;
+            --primary: #60a5fa;
+            --accent: #2563eb;
+            --border: #29374d;
+            --green: #4ade80;
+            --nav: rgba(11,17,32,0.95);
+        }
+
+        [data-theme="light"] {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --surface-hover: #eff6ff;
+            --text: #172033;
+            --muted: #475569;
+            --primary: #1d4ed8;
+            --accent: #2563eb;
+            --border: #dbe3ee;
+            --green: #15803d;
+            --nav: rgba(248,250,252,0.95);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            transition: background 0.25s, color 0.25s;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        button, a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        button {
+            font: inherit;
+            cursor: pointer;
+        }
+
+        a:focus-visible, button:focus-visible {
+            outline: 3px solid var(--primary);
+            outline-offset: 5px;
+        }
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 20px;
+            background: var(--accent);
+            color: white;
+            padding: 12px;
+            z-index: 1000;
+        }
+
+        .skip-link:focus {
+            top: 10px;
+        }
+
+        /* Navigation */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--nav);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            min-height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            color: var(--text);
+            font-size: 25px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .icon-button {
+            border: 1px solid var(--border);
+            background: var(--surface);
+            color: var(--text);
+            border-radius: 8px;
+            padding: 7px 12px;
+        }
+
+        #menuButton {
+            display: none;
+        }
+
+        /* Hero */
+
+        .hero {
+            padding: 100px 0 70px;
+            background: radial-gradient(
+                ellipse at top right,
+                rgba(37,99,235,0.13),
+                transparent 60%
+            );
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 0.8fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 6vw, 76px);
+            line-height: 1.12;
+            letter-spacing: -3px;
+            margin-bottom: 15px;
+        }
+
+        .hero-role {
+            color: var(--primary);
+            font-size: clamp(22px, 3vw, 32px);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            font-size: 17px;
+            color: var(--muted);
+            max-width: 640px;
+        }
+
+        .availability {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            border: 1px solid var(--border);
+            padding: 6px 13px;
+            border-radius: 30px;
+            font-size: 13px;
+            color: var(--green);
+            margin-bottom: 25px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--green);
+            border-radius: 50%;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 22px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            border: 1px solid var(--accent);
+        }
+
+        .btn-outline {
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+
+        .profile-card {
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 35px;
+            background: var(--surface);
+            text-align: center;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 22px;
+            display: grid;
+            place-items: center;
+            font-size: 54px;
+            font-weight: 700;
+            color: white;
+            background: linear-gradient(135deg,#1d4ed8,#0f172a);
+            border: 4px solid var(--border);
+            object-fit: cover;
+        }
+
+        .profile-card h2 {
+            font-size: 23px;
+        }
+
+        .profile-card p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        .profile-divider {
+            border-top: 1px solid var(--border);
+            margin: 20px 0;
+        }
+
+        .profile-detail {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 8px 0;
+            font-size: 13px;
+            text-align: left;
+        }
+
+        .profile-detail span {
+            color: var(--muted);
+        }
+
+        /* Statistics */
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 18px;
+            margin-top: 55px;
+        }
+
+        .stat {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 26px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 750;
+            color: var(--primary);
+        }
+
+        .stat-label {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* General sections */
+
+        section {
+            padding: 75px 0;
+        }
+
+        .section-heading {
+            margin-bottom: 36px;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(28px,4vw,40px);
+            letter-spacing: -1px;
+            line-height: 1.3;
+            margin: 7px 0 12px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            max-width: 700px;
+        }
+
+        .section-number {
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 28px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+            font-size: 19px;
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .card:hover {
+            border-color: var(--primary);
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 20px;
+        }
+
+        /* About */
+
+        .about-text p {
+            color: var(--muted);
+            margin-bottom: 17px;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin-top: 12px;
+        }
+
+        .feature-list li {
+            color: var(--muted);
+            margin: 12px 0;
+            font-size: 14px;
+        }
+
+        .feature-list li::before {
+            content: "✓";
+            color: var(--green);
+            font-weight: 700;
+            margin-right: 12px;
+        }
+
+        /* Career timeline */
+
+        .timeline {
+            border-left: 2px solid var(--border);
+            margin-left: 10px;
+            padding-left: 30px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 22px;
+            padding: 26px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+            background: var(--primary);
+            left: -39px;
+            top: 30px;
+            border: 3px solid var(--bg);
+        }
+
+        .date {
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .timeline-item h3 {
+            font-size: 20px;
+        }
+
+        .company {
+            color: var(--muted);
+            font-size: 14px;
+            margin: 3px 0 14px;
+        }
+
+        .timeline-item ul {
+            padding-left: 20px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .timeline-item li {
+            margin: 6px 0;
+        }
+
+        /* Skills */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 18px;
+        }
+
+        .skill-group {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px;
+        }
+
+        .skill-group h3 {
+            font-size: 17px;
+            margin-bottom: 17px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            border: 1px solid var(--border);
+            background: var(--surface-hover);
+            color: var(--muted);
+            padding: 6px 11px;
+            border-radius: 6px;
+            font-size: 12px;
+        }
+
+        .learning-note {
+            color: var(--muted);
+            font-size: 12px;
+            margin-top: 14px;
+        }
+
+        /* Projects */
+
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .filter {
+            padding: 8px 15px;
+            color: var(--muted);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            font-size: 13px;
+        }
+
+        .filter.active {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 20px;
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 28px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .project-card[hidden] {
+            display: none;
+        }
+
+        .project-category {
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 22px;
+            flex-grow: 1;
+        }
+
+        /* Certifications */
+
+        .certificate {
+            border: 1px solid var(--border);
+            background: var(--surface);
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .certificate-label {
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .certificate h3 {
+            font-size: 19px;
+            line-height: 1.4;
+        }
+
+        .certificate p {
+            color: var(--muted);
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        /* Contact */
+
+        .contact-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 45px;
+            text-align: center;
+        }
+
+        .contact-box h2 {
+            font-size: 34px;
+            margin-bottom: 14px;
+        }
+
+        .contact-box p {
+            color: var(--muted);
+            max-width: 630px;
+            margin: auto;
+        }
+
+        .contact-box .actions {
+            justify-content: center;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 28px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        footer a {
+            display: inline-block;
+            margin-top: 8px;
+        }
+
+        @media (max-width: 850px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .hero {
+                padding-top: 65px;
+            }
+
+            .profile-card {
+                max-width: 430px;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2,1fr);
+            }
+
+            #menuButton {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                background: var(--surface);
+                border-bottom: 1px solid var(--border);
+                padding: 22px 5%;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .skills-grid,
+            .projects-grid,
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                gap: 8px;
+            }
+
+            .stat {
+                padding: 15px 5px;
+            }
+
+            .stat-number {
+                font-size: 27px;
+            }
+
+            .stat-label {
+                font-size: 11px;
+            }
+
+            section {
+                padding: 50px 0;
+            }
+
+            .timeline {
+                padding-left: 22px;
+            }
+
+            .timeline-item::before {
+                left: -31px;
+            }
+
+            .timeline-item,
+            .card,
+            .project-card {
+                padding: 20px;
+            }
+
+            .contact-box {
+                padding: 25px 18px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">
+    Skip to content
+</a>
+
+<header>
+    <nav class="container" aria-label="Main navigation">
+        <a href="#home" class="logo">BD<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="icon-button" id="themeButton"
+                aria-label="Switch colour theme">☀</button>
+
+            <button class="icon-button" id="menuButton"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks">☰</button>
+        </div>
+    </nav>
+</header>
+
+<main id="main">
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+        <div class="container">
+
+            <div class="hero-grid">
+
+                <div>
+                    <div class="availability">
+                        <span class="status-dot"></span>
+                        Open to new opportunities
+                    </div>
+
+                    <p class="eyebrow">
+                        Hello, I'm
+                    </p>
+
+                    <h1>Bhavesh Desai</h1>
+
+                    <div class="hero-role">
+                        Software QA Engineer
+                    </div>
+
+                    <p class="hero-description">
+                        QA Engineer with 5+ years of experience
+                        delivering reliable web applications and
+                        e-commerce experiences through comprehensive
+                        software testing, quality assurance and
+                        continuous improvement.
+                    </p>
+
+                    <p class="hero-description"
+                        style="margin-top:15px">
+                        Currently expanding my expertise in
+                        test automation using Playwright and JavaScript.
+                    </p>
+
+                    <div class="actions">
+
+                        <a class="btn btn-primary" href="#projects">
+                            Explore My Work
+                        </a>
+
+                        <a class="btn btn-outline"
+                           href="https://www.linkedin.com/in/bhaveshdesai36/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn Profile ↗
+                        </a>
+
+                        <a class="btn btn-outline" href="#contact">
+                            Get in Touch
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="profile-card">
+
+                    <!-- Replace initials with professional photo later -->
+
+                    <div class="avatar">BD</div>
+
+                    <h2>Bhavesh Desai</h2>
+
+                    <p>Quality Assurance Engineer</p>
+
+                    <div class="profile-divider"></div>
+
+                    <div class="profile-detail">
+                        <span>Location</span>
+                        <strong>Indore, India</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Experience</span>
+                        <strong>5+ Years in QA</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Work preference</span>
+                        <strong>Remote / Hybrid</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Currently learning</span>
+                        <strong>Playwright</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Years of QA Experience</div>
+                </div>
+
+                <div class="stat">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Microsoft Certifications</div>
+                </div>
+
+                <div class="stat">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">QA Career Stages</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">01 / ABOUT ME</span>
+                <h2>Quality at Every Stage</h2>
+                <p>
+                    Combining analytical thinking, attention to
+                    detail and practical testing experience.
+                </p>
+            </div>
+
+            <div class="two-column">
+
+                <div class="about-text">
+
+                    <p>
+                        I am a QA Engineer with over five years
+                        of experience in software testing,
+                        specialising in web applications,
+                        e-commerce platforms, WordPress and WooCommerce.
+                    </p>
+
+                    <p>
+                        At Multidots, I progressed from QA Trainee
+                        to Junior QA Engineer and subsequently
+                        to QA Engineer, gaining experience in
+                        functional testing, regression testing,
+                        release validation and complex digital platforms.
+                    </p>
+
+                    <p>
+                        My work involves identifying defects,
+                        validating business requirements,
+                        improving testing coverage and collaborating
+                        with development teams to deliver reliable
+                        software experiences.
+                    </p>
+
+                    <p>
+                        I am currently strengthening my skills in
+                        Playwright automation, API testing and
+                        database testing to broaden my technical capabilities.
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>What I Bring to a QA Team</h3>
+
+                    <ul class="feature-list">
+                        <li>Strong functional and regression testing experience</li>
+                        <li>End-to-end business workflow validation</li>
+                        <li>Web application and e-commerce expertise</li>
+                        <li>Cross-browser and responsive testing</li>
+                        <li>Structured defect reporting and investigation</li>
+                        <li>Production release and migration testing</li>
+                        <li>Continuous learning and technical improvement</li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+
+    <section id="experience">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">02 / EXPERIENCE</span>
+                <h2>Professional Journey</h2>
+                <p>
+                    Career progression through hands-on software
+                    testing and quality assurance.
+                </p>
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline-item">
+                    <div class="date">October 2022 — Present</div>
+                    <h3>QA Engineer</h3>
+                    <div class="company">Multidots Solutions Pvt. Ltd.</div>
+
+                    <ul>
+                        <li>Functional, regression and end-to-end testing.</li>
+                        <li>Headless website migration and e-commerce validation.</li>
+                        <li>Checkout, payment, pricing, shipping and tax testing.</li>
+                        <li>API and database testing fundamentals.</li>
+                        <li>Test case design, defect reporting and release validation.</li>
+                        <li>Technical SEO, CSV and product feed validation.</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="date">November 2021 — October 2022</div>
+                    <h3>Junior QA Engineer</h3>
+                    <div class="company">Multidots Solutions Pvt. Ltd.</div>
+
+                    <ul>
+                        <li>Executed functional, smoke, sanity and regression tests.</li>
+                        <li>Prepared test cases and documented software defects.</li>
+                        <li>Validated web applications across browsers and devices.</li>
+                        <li>Promoted to QA Engineer in October 2022.</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="date">August 2021 — November 2021</div>
+                    <h3>QA Trainee</h3>
+                    <div class="company">Multidots Solutions Pvt. Ltd.</div>
+
+                    <ul>
+                        <li>Received practical training in software testing.</li>
+                        <li>Assisted with test execution and defect reporting.</li>
+                        <li>Learned WordPress and web application testing.</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="date">Previous Experience</div>
+                    <h3>SEO Executive &amp; SEO Team Lead</h3>
+                    <div class="company">Argalon Technologies</div>
+
+                    <ul>
+                        <li>Technical SEO and website analysis.</li>
+                        <li>Search engine optimisation activities.</li>
+                        <li>Team coordination and reporting.</li>
+                    </ul>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">03 / EXPERTISE</span>
+                <h2>Technical Skills</h2>
+                <p>
+                    Established testing expertise complemented by
+                    developing automation and technical skills.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-group">
+                    <h3>Software Testing</h3>
+                    <div class="tags">
+                        <span class="tag">Functional Testing</span>
+                        <span class="tag">Regression Testing</span>
+                        <span class="tag">Manual Testing</span>
+                        <span class="tag">Smoke Testing</span>
+                        <span class="tag">Sanity Testing</span>
+                        <span class="tag">End-to-End Testing</span>
+                        <span class="tag">Exploratory Testing</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>QA Processes</h3>
+                    <div class="tags">
+                        <span class="tag">Test Case Design</span>
+                        <span class="tag">Test Execution</span>
+                        <span class="tag">Defect Management</span>
+                        <span class="tag">Bug Reporting</span>
+                        <span class="tag">SDLC</span>
+                        <span class="tag">STLC</span>
+                        <span class="tag">Release Validation</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Web &amp; E-commerce</h3>
+                    <div class="tags">
+                        <span class="tag">WordPress</span>
+                        <span class="tag">WooCommerce</span>
+                        <span class="tag">Headless WordPress</span>
+                        <span class="tag">Checkout Testing</span>
+                        <span class="tag">Payment Gateways</span>
+                        <span class="tag">Responsive Testing</span>
+                        <span class="tag">Cross-Browser Testing</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>API &amp; Database</h3>
+                    <div class="tags">
+                        <span class="tag">Postman</span>
+                        <span class="tag">REST API</span>
+                        <span class="tag">JSON</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Data Validation</span>
+                    </div>
+                    <p class="learning-note">
+                        Foundational knowledge; actively developing practical skills.
+                    </p>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Testing Tools</h3>
+                    <div class="tags">
+                        <span class="tag">Chrome DevTools</span>
+                        <span class="tag">Screaming Frog</span>
+                        <span class="tag">Google Sheets</span>
+                        <span class="tag">CSV Validation</span>
+                        <span class="tag">Technical SEO</span>
+                        <span class="tag">Product Feed Validation</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Automation &amp; Programming</h3>
+                    <div class="tags">
+                        <span class="tag">Playwright</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">GitHub</span>
+                    </div>
+                    <p class="learning-note">
+                        Automation skills in active development.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">04 / PORTFOLIO</span>
+                <h2>Featured Projects</h2>
+                <p>
+                    Selected professional testing experiences,
+                    QA utilities and learning projects.
+                </p>
+            </div>
+
+            <div class="filters" aria-label="Filter projects">
+                <button class="filter active" data-filter="all"
+                    aria-pressed="true">All Projects</button>
+
+                <button class="filter" data-filter="qa"
+                    aria-pressed="false">Professional QA</button>
+
+                <button class="filter" data-filter="tools"
+                    aria-pressed="false">QA Tools</button>
+
+                <button class="filter" data-filter="automation"
+                    aria-pressed="false">Automation</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card" data-category="qa">
+
+                    <div class="project-category">Professional QA</div>
+
+                    <h3>Headless E-commerce Migration</h3>
+
+                    <p>
+                        Comprehensive testing of a WordPress and
+                        WooCommerce migration to a headless architecture,
+                        covering frontend and backend data validation,
+                        checkout, payment gateways, dealer pricing,
+                        shipping, taxes, product feeds and release readiness.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">WooCommerce</span>
+                        <span class="tag">Migration Testing</span>
+                        <span class="tag">E2E Testing</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card" data-category="qa">
+
+                    <div class="project-category">Professional QA</div>
+
+                    <h3>Automotive E-commerce Platform</h3>
+
+                    <p>
+                        End-to-end testing of automotive e-commerce
+                        functionality including product listings,
+                        search, filtering, sorting, navigation,
+                        product variations and responsive behaviour.
+                        Comparative testing across legacy and headless platforms.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Web QA</span>
+                        <span class="tag">Regression</span>
+                        <span class="tag">Cross-Browser</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card" data-category="qa">
+
+                    <div class="project-category">Professional QA</div>
+
+                    <h3>Digital Publishing Platforms</h3>
+
+                    <p>
+                        QA testing of WordPress publishing platforms
+                        including content workflows, plugin updates,
+                        SEO metadata, sitemap validation, structured
+                        data, cookie consent and production deployment checks.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">WordPress</span>
+                        <span class="tag">Technical SEO</span>
+                        <span class="tag">Release Testing</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card" data-category="tools">
+
+                    <div class="project-category">QA Productivity Tool</div>
+
+                    <h3>SEO Metadata Comparison Tool</h3>
+
+                    <p>
+                        A custom QA utility designed to compare website
+                        metadata during migrations, with side-by-side
+                        comparison, mismatch highlighting, configurable
+                        fields and CSV-based comparison capabilities.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">QA Utility</span>
+                        <span class="tag">Data Comparison</span>
+                        <span class="tag">SEO</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card" data-category="automation">
+
+                    <div class="project-category">Learning — In Progress</div>
+
+                    <h3>Playwright Automation Practice</h3>
+
+                    <p>
+                        Developing hands-on experience with browser
+                        automation, JavaScript, locators, assertions
+                        and authentication workflows through practical
+                        exercises and ongoing professional development.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Playwright</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Browser Automation</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="learning-note" style="margin-top:20px">
+                Professional projects are described without
+                confidential client information.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+
+    <section id="certifications">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-number">05 / QUALIFICATIONS</span>
+                <h2>Certifications &amp; Education</h2>
+            </div>
+
+            <div class="two-column">
+
+                <div class="certificate">
+                    <div class="certificate-label">
+                        MICROSOFT CERTIFICATION
+                    </div>
+
+                    <h3>MTA: Database Fundamentals</h3>
+
+                    <p>Issued by Microsoft</p>
+                </div>
+
+                <div class="certificate">
+                    <div class="certificate-label">
+                        MICROSOFT CERTIFICATION
+                    </div>
+
+                    <h3>
+                        MTA: HTML5 Application Development Fundamentals
+                    </h3>
+
+                    <p>Issued by Microsoft</p>
+                </div>
+
+                <div class="certificate">
+                    <div class="certificate-label">
+                        EDUCATION
+                    </div>
+
+                    <h3>Bachelor of Engineering</h3>
+
+                    <p>Computer Science and Engineering</p>
+                    <p>Rajiv Gandhi Proudyogiki Vishwavidyalaya</p>
+                    <p>Graduated in 2018</p>
+                </div>
+
+                <div class="certificate">
+                    <div class="certificate-label">
+                        CURRENT PROFESSIONAL DEVELOPMENT
+                    </div>
+
+                    <h3>Playwright Test Automation</h3>
+
+                    <p>Udemy — Course in progress</p>
+
+                    <p>
+                        Developing practical skills in modern
+                        browser-based test automation.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+        <div class="container">
+
+            <div class="contact-box">
+
+                <span class="section-number">06 / CONTACT</span>
+
+                <h2>Let's Connect</h2>
+
+                <p>
+                    Open to QA Engineer, Software Test Engineer,
+                    Quality Assurance and suitable hybrid
+                    testing opportunities. Interested in
+                    remote roles and opportunities to contribute
+                    to reliable software products.
+                </p>
+
+                <div class="actions">
+
+                    <a class="btn btn-primary"
+                       href="https://www.linkedin.com/in/bhaveshdesai36/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Connect on LinkedIn ↗
+                    </a>
+
+                    <a class="btn btn-outline"
+                       href="https://github.com/bhaveshd36"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View GitHub ↗
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>
+            © <span id="year">2026</span> Bhavesh Desai.
+            Professional QA Portfolio.
+        </p>
+        <a href="#home">Back to top ↑</a>
+    </div>
+</footer>
+
+<script>
+    // Light and dark theme
+
+    const themeButton = document.getElementById('themeButton');
+
+    function setTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+
+        themeButton.textContent = theme === 'dark' ? '☀' : '☾';
+
+        themeButton.setAttribute(
+            'aria-label',
+            theme === 'dark'
+                ? 'Switch to light mode'
+                : 'Switch to dark mode'
+        );
+
+        try {
+            localStorage.setItem('portfolio-theme', theme);
+        } catch (error) {
+            // Theme still works without local storage.
+        }
+    }
+
+    let savedTheme = 'dark';
+
+    try {
+        savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
+    } catch (error) {}
+
+    setTheme(savedTheme === 'light' ? 'light' : 'dark');
+
+    themeButton.addEventListener('click', function () {
+        const currentTheme =
+            document.documentElement.getAttribute('data-theme');
+
+        setTheme(currentTheme === 'dark' ? 'light' : 'dark');
+    });
+
+    // Mobile navigation
+
+    const menuButton = document.getElementById('menuButton');
+    const navLinks = document.getElementById('navLinks');
+
+    function closeMenu() {
+        navLinks.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+    }
+
+    menuButton.addEventListener('click', function () {
+        const isOpen = navLinks.classList.toggle('open');
+        menuButton.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(function(link) {
+        link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+            closeMenu();
+        }
+    });
+
+    // Project filtering
+
+    const filters = document.querySelectorAll('.filter');
+    const projects = document.querySelectorAll('.project-card');
+
+    filters.forEach(function (button) {
+        button.addEventListener('click', function () {
+
+            filters.forEach(function (filter) {
+                filter.classList.remove('active');
+                filter.setAttribute('aria-pressed', 'false');
+            });
+
+            button.classList.add('active');
+            button.setAttribute('aria-pressed', 'true');
+
+            const category = button.dataset.filter;
+
+            projects.forEach(function (project) {
+                project.hidden =
+                    category !== 'all' &&
+                    project.dataset.category !== category;
+            });
+
+        });
+    });
+
+    // Automatically update the copyright year
+
+    document.getElementById('year').textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
